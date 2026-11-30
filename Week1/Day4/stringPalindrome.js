@@ -13,11 +13,11 @@ function isStringPalindrome(inputString){
     console.log("Reverse string - ",reversedString)  
 
     if(inputString.toLowerCase() === reversedString.toLowerCase()){
-        console.log('The string ', inputString, 'is a Palindrom')
+        console.log(`The string ${inputString} is a Palindrom`)
     }
     else
     {
-        console.log('The string ', inputString, 'is Not a Palindrom')
+        console.log(`The string ${inputString} is Not a Palindrome`)
     }
 }
 

@@ -24,9 +24,9 @@ function isAnagram(str1,str2){
 
     //compare the sorted strings to check if its an Anagram
     if(sortedStr1 === sortedStr2)
-        console.log('The strings ', str1, 'and',str2, 'are Anagrams')
+        console.log(`The strings ${str1} and ${str2} are Anagrams`)
     else
-        console.log('The strings ', str1, 'and',str2, 'are NOT Anagrams')
+        console.log(`The strings ${str1} and ${str2} are NOT Anagrams`)
 }
 
 //call function for word length

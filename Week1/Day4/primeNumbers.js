@@ -1,3 +1,4 @@
+//print all prime numbers between 1-100
 let isPrime = false
 for(let i=2;i<=100;i++){
     let isPrime = true
