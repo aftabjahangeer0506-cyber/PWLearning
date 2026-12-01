@@ -14,7 +14,7 @@ function runTests(testType){
             break;
         case 'Regression': console.log('Test Type is Regression Test');
             break;
-        default: console.log('Test Type is Smoke Test')        
+        default: console.log('Unknown Test Type')        
             break;
     }
 }

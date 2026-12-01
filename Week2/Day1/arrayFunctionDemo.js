@@ -1,7 +1,7 @@
-let numArray = [23,65,"Testleaf",34.6,"Playwright",68]
+let numArray = [23, 65, "Testleaf", 34.6, "Playwright", 68]
 console.log(`Original Array - ${numArray}\n`)
 //Push()
-numArray.push('Hello','World')
+numArray.push('Hello', 'World')
 console.log(`Array after Push() - ${numArray}\n`)
 //Pop()
 numArray.pop()
