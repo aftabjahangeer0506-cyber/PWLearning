@@ -1,11 +1,12 @@
 /* testcase to launch two separate browser instances 
 Load Red Bus in an Edge browser instance and Flipkart in a 
-Webkit browser and verify the page title and URL. */
+Webkit browser and verify the page title and URL */
+//Not using page fixtures.
 
 import { chromium, webkit, test } from "@playwright/test"
 
 test('launch red bus and flipkart', async () => {
-    
+
     //launch browser MSEdge
     let browserEdge = await chromium.launch({ headless: false, channel: "msedge" })
     //create browser context

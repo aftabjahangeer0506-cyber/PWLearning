@@ -9,7 +9,7 @@ function checkBrowserVersion(callbackFun) {
 }
 //callback function
 function broserCallback(argBrowser) {
-    console.log(`Browser version using callback ${argBrowser}`);
+    console.log(`Browser name using callback ${argBrowser}`);
 }
 //invoking the function with the callbackfunction name as argument
 checkBrowserVersion(broserCallback)
