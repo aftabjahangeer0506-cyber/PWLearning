@@ -13,10 +13,10 @@ function isAnagram(str1, str2) {
 
     // remove trailing white spaces,conver to lower case,split to an array,sort the array and then join to form a string
     let inputStr1 = new String(str1)
-    let sortedStr1 = inputStr1.toLowerCase().split('').sort().join('').trim() 
+    let sortedStr1 = inputStr1.trim().toLowerCase().split('').sort().join('')
 
     let inputStr2 = new String(str2)
-    let sortedStr2 = inputStr2.toLowerCase().split('').sort().join('').trim()
+    let sortedStr2 = inputStr2.trim().toLowerCase().split('').sort().join('')
 
     //compare the sorted strings to check if its an Anagram
     if (sortedStr1 === sortedStr2)
