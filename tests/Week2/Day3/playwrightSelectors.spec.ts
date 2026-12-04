@@ -1,7 +1,7 @@
 /* Code to demonstrate the use of different Playwright built-in locators 
 to identify and interact with web elements.*/
 
-import { chromium, test, expect } from "playwright/test"
+import { chromium, test, expect } from "@playwright/test"
 test('Use of Playwright locators', async ({ page }) => {
     //naviagate to the url of the parabank page
     await page.goto("https://parabank.parasoft.com/parabank/index.htm")
